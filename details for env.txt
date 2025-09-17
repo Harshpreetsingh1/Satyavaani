@@ -1,0 +1,4 @@
+TWILIO_ACCOUNT_SID=AC**********************************
+TWILIO_AUTH_TOKEN=********************************
+WEBHOOK_URL=https://{ Enter webhook detail }/webhook
+PORT=3000 
